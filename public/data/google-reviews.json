@@ -1,0 +1,23 @@
+{
+  "source": "google",
+  "reviews": [
+    {
+      "authorName": "Sally K.",
+      "rating": 5,
+      "text": "Courteous, prompt and professional from start to finish. Our roof looks brand new.",
+      "profilePhotoUrl": "assets/images/reviewer-1.png"
+    },
+    {
+      "authorName": "John M.",
+      "rating": 5,
+      "text": "Great communication, clean work site and no surprise costs. Highly recommended.",
+      "profilePhotoUrl": "assets/images/reviewer-2.png"
+    },
+    {
+      "authorName": "Alex G.",
+      "rating": 4,
+      "text": "They handled weather delays really well and still delivered a great outcome.",
+      "profilePhotoUrl": "assets/images/reviewer-3.png"
+    }
+  ]
+}
